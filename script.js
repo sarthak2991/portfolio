@@ -59,7 +59,7 @@ if (form) {
           'Accept': 'application/json'
         },
         body: JSON.stringify({
-          access_key: 'YOUR_ACCESS_KEY_HERE', // Paste your Access Key from Step 1
+          access_key: '__WEB3FORMS_KEY__', // Paste your Access Key from Step 1
           name: name,
           email: email,
           message: message,
